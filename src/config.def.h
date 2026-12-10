@@ -237,6 +237,7 @@ static const Key keys[] = {
    SHCMD("maim | xclip -selection clipboard -t image/png")},
   {MODKEY | ShiftMask, XK_p, spawn,
    SHCMD("maim --select | xclip -selection clipboard -t image/png")},
+  {Mod1Mask, XK_z, spawn, SHCMD("boomer")},
 
   // launchers
   {MODKEY, XK_d, spawn, SHCMD("dmenu_run -p '󰀻 '")},
