@@ -244,8 +244,7 @@ static const Key keys[] = {
   {MODKEY, XK_Return, spawn, SHCMD("st")},
 
   // toggle stuff
-  {MODKEY, XK_p, spawn,
-   SHCMD("pgrep -x picom >/dev/null && pkill -x picom || picom -b")},
+  {MODKEY, XK_p, spawn, SHCMD("pkill -x ricom || ricom &")},
   {MODKEY, XK_b, togglebar, {0}},
   {MODKEY | Mod1Mask, XK_0, togglegaps, {0}},
   {MODKEY | ShiftMask, XK_space, togglefloating, {0}},
