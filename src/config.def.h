@@ -245,8 +245,8 @@ static const Key keys[] = {
 
   // toggle stuff
   {MODKEY, XK_p, spawn,
-   SHCMD("pkill -x .ricom-wrapped || pkill -x ricom || ricom &")} {
-    MODKEY, XK_b, togglebar, {0}},
+   SHCMD("pkill -x .ricom-wrapped || pkill -x ricom || ricom &")},
+  {MODKEY, XK_b, togglebar, {0}},
   {MODKEY | Mod1Mask, XK_0, togglegaps, {0}},
   {MODKEY | ShiftMask, XK_space, togglefloating, {0}},
   {MODKEY, XK_f, togglefullscr, {0}},
