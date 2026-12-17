@@ -4110,7 +4110,7 @@ void updatebarpos(Monitor* m) {
 
   /* Hide window borders while the tab bar is visible. */
   for (c = m->clients; c; c = c->next) {
-    int bw = (tabs && !c->isfullscreen) ? 0 : m->borderpx;
+    int bw = (tabs || c->isfullscreen) ? 0 : m->borderpx;
     if (c->bw == bw) continue;
     c->bw = bw;
     XSetWindowBorderWidth(dpy, c->win, c->bw);
