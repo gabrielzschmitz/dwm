@@ -233,13 +233,10 @@ static const Key keys[] = {
 
   // screenshot fullscreen and cropped
   {MODKEY | ControlMask, XK_p, spawn,
-   SHCMD("maim --window \"$(ricomctl capture-target)\" "
-         "| xclip -selection clipboard -t image/png")},
+   SHCMD("maim | xclip -selection clipboard -t image/png")},
+
   {MODKEY | ShiftMask, XK_p, spawn,
-   SHCMD("geometry=$(slop -f '%g') || exit; "
-         "target=$(ricomctl capture-target) || exit; "
-         "maim --window \"$target\" --parent root --geometry \"$geometry\" "
-         "| xclip -selection clipboard -t image/png")},
+   SHCMD("maim --select | xclip -selection clipboard -t image/png")},
   {Mod1Mask, XK_z, spawn, SHCMD("boomer")},
 
   // launchers
